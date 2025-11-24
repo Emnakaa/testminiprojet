@@ -1,0 +1,13 @@
+#calendar{position:relative;min-height:560px;border-radius:16px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(135deg,#0f1720,#0c1219);box-shadow:0 12px 40px rgba(0,0,0,.4);padding:20px;overflow:hidden}
+#calendar::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(108,197,255,.3),transparent)}
+.calendar-toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.06)}
+.calendar-toolbar .btn{border-radius:10px;font-size:13px}
+.cal-header{display:grid;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.06)}
+.cal-header .cal-col{text-align:center;font-weight:600;color:var(--primary);font-size:13px;padding:8px}
+.cal-grid{position:relative;background:rgba(0,0,0,.15);border-radius:12px;padding:8px}
+.cal-hour{font-size:11px;color:var(--muted);padding:8px 12px;text-align:right;border-right:1px solid rgba(255,255,255,.05)}
+.cal-cell{background:rgba(255,255,255,.02);transition:background .2s ease}
+.cal-cell:hover{background:rgba(255,255,255,.04)}
+.cal-event{cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;font-weight:500;line-height:1.3;transition:all .2s ease}
+.cal-event:hover{z-index:10;transform:scale(1.02);box-shadow:0 6px 20px rgba(108,197,255,.3)}
+.event{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;background:rgba(108,197,255,.15);border:1px solid rgba(108,197,255,.3);color:var(--text);font-weight:500;font-size:13px}
